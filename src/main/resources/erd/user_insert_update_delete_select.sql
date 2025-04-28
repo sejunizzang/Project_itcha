@@ -10,7 +10,7 @@ insert into userinfo(userinfo_id,userinfo_password,userinfo_name,userinfo_email)
 --update user
 update  userinfo
 set password='1111',name='임세준3',email='itcha3@naver.com' 
-where userid='sejun1';
+where userinfo_id='sejun1';
 --pk delete
 --delete userinfo where userid='sejun1';
 
