@@ -1,12 +1,12 @@
 package com.itwill.user;
 
-public class userInfo {
+public class UserInfo {
 	private String userinfo_id;
 	private String userinfo_password;
 	private String userinfo_name;
 	private String userinfo_email;
 
-	public userInfo(String userinfo_id, String userinfo_password, String userinfo_name, String userinfo_email) {
+	public UserInfo(String userinfo_id, String userinfo_password, String userinfo_name, String userinfo_email) {
 		super();
 		this.userinfo_id = userinfo_id;
 		this.userinfo_password = userinfo_password;
