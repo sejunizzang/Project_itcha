@@ -14,3 +14,4 @@ select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo;
 --select count by userinfo_id
 select count(*) cnt from userinfo where userinfo_id='sejun1'; 
 
+-------------------------------------------------------------------------------------------------------------
