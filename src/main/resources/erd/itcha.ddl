@@ -5,20 +5,11 @@ DROP TABLE bookmark CASCADE CONSTRAINTS;
 DROP TABLE movie CASCADE CONSTRAINTS;
 DROP TABLE userinfo CASCADE CONSTRAINTS;
 
-
-
-/**********************************/
-/* Table Name: user */
-/**********************************/
-
-
-
 CREATE TABLE userinfo(
 		userinfo_id                   		VARCHAR2(50)		 NOT NULL		 PRIMARY KEY,
 		userinfo_password             		VARCHAR2(50)		 NOT NULL,
 		userinfo_name                 		VARCHAR2(50)		 NOT NULL,
 		userinfo_email                		VARCHAR2(50)		 NOT NULL
-
 );
 
 
@@ -36,9 +27,10 @@ CREATE TABLE movie(
 
 CREATE TABLE bookmark(
 		bookmark_no                   		INTEGER		 NOT NULL		 PRIMARY KEY,
-		user_id                       		VARCHAR2(50)		 NOT NULL,
+		userinfo_id                   		VARCHAR2(50)		 NOT NULL,
 		movie_no                      		INTEGER		 NOT NULL,
-  FOREIGN KEY (movie_no) REFERENCES movie (movie_no)
+  FOREIGN KEY (movie_no) REFERENCES movie (movie_no),
+  FOREIGN KEY (userinfo_id) REFERENCES userinfo (userinfo_id)
 );
 
 
@@ -52,15 +44,17 @@ CREATE TABLE review(
 		review_no                     		INTEGER		 NOT NULL		 PRIMARY KEY,
 		review_content                		VARCHAR2(2048)		 NULL ,
 		review_rating                 		NUMBER(2,1)		 NOT NULL,
-		user_id                       		VARCHAR2(50)		 NOT NULL
+		userinfo_id                   		VARCHAR2(50)		 NOT NULL,
+  FOREIGN KEY (userinfo_id) REFERENCES userinfo (userinfo_id)
 );
 
 
 CREATE TABLE purchase(
 		purchase_no                   		INTEGER		 NOT NULL		 PRIMARY KEY,
-		user_id                       		VARCHAR2(50)		 NULL ,
+		userinfo_id                   		VARCHAR2(50)		 NULL ,
 		movie_no                      		INTEGER		 NOT NULL,
 		movie_price                   		INTEGER		 NOT NULL,
+  FOREIGN KEY (userinfo_id) REFERENCES userinfo (userinfo_id),
   FOREIGN KEY (movie_no) REFERENCES movie (movie_no)
 );
 
