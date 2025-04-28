@@ -10,14 +10,8 @@ DROP TABLE userinfo CASCADE CONSTRAINTS;
 /**********************************/
 /* Table Name: user */
 /**********************************/
-DROP TABLE USER CASCADE CONSTRAINTS;
 
-CREATE TABLE user(
-		user_id                       		VARCHAR2(50)		 NOT NULL,
-		user_password                 		VARCHAR2(50)		 NOT NULL,
-		user_name                     		VARCHAR2(50)		 NOT NULL,
-		user_email                    		VARCHAR2(50)		 NOT NULL,
-        );
+
 
 CREATE TABLE userinfo(
 		userinfo_id                   		VARCHAR2(50)		 NOT NULL		 PRIMARY KEY,
