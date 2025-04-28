@@ -7,6 +7,8 @@ DROP TABLE user CASCADE CONSTRAINTS;
 /**********************************/
 /* Table Name: user */
 /**********************************/
+DROP TABLE USER CASCADE CONSTRAINTS;
+
 CREATE TABLE user(
 		user_id                       		VARCHAR2(50)		 NOT NULL,
 		user_password                 		VARCHAR2(50)		 NOT NULL,
