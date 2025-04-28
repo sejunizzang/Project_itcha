@@ -44,7 +44,8 @@ CREATE TABLE review(
 		review_rating                 		NUMBER(2,1)		 NOT NULL,
 		userinfo_id                   		VARCHAR2(50)		 NOT NULL
 );
-
+DROP SEQUENCE review_review_no_SEQ;
+CREATE SEQUENCE review_review_no_SEQ NOMAXVALUE NOCACHE NOORDER NOCYCLE;
 
 CREATE TABLE purchase(
 		purchase_no                   		INTEGER		 NOT NULL,
