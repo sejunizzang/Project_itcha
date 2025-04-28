@@ -15,19 +15,23 @@ select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo;
 select count(*) cnt from userinfo where userinfo_id='sejun1'; 
 
 -------------------------------------------------------------------------------------------------------------
+--moive select
+select * from movie where movie_no = 1;
 
---review update
-UPDATE review
-SET review_content = '추천이요!', review_rating = 4.2
-WHERE review_no = 1;
+--movie select all
+select * from movie;
 
---review delete
+--movie update
+update movie
+set movie_title = '수정제목1',
+    movie_content = '수정내용1',
+    movie_detail = '나배우',
+    movie_genre = '로맨스',
+    movie_runningtime = 110,
+    movie_price = 9500
+where movie_no = 2;
 
+--movie delete
+delete from movie where movie_no = 2;
 
---reivew select
-
---select all
-
---select count by movie_no
-
---select count by 
+-------------------------------------------------------------------------------------------------------------
