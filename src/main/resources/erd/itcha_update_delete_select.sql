@@ -15,3 +15,19 @@ select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo;
 select count(*) cnt from userinfo where userinfo_id='sejun1'; 
 
 -------------------------------------------------------------------------------------------------------------
+
+--review update
+UPDATE review
+SET review_content = '추천이요!', review_rating = 4.2
+WHERE review_no = 1;
+
+--review delete
+
+
+--reivew select
+
+--select all
+
+--select count by movie_no
+
+--select count by 
