@@ -9,13 +9,13 @@ insert into userinfo(userinfo_id,userinfo_password,userinfo_name,userinfo_email)
 
 --update user
 update  userinfo
-set password='1111',name='임세준3',email='itcha3@naver.com' 
+set userinfo_password='1111',userinfo_name='임세준3',userinfo_email='itcha3@naver.com' 
 where userinfo_id='sejun1';
 --pk delete
---delete userinfo where userid='sejun1';
+--delete userinfo where userinfo_id='sejun1';
 
 --select pk
---select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo where userid='sejun2';
+--select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo where userinfo_id='sejun2';
 
 --select all
 select userinfo_id,userinfo_password,userinfo_name,userinfo_email from userinfo;
