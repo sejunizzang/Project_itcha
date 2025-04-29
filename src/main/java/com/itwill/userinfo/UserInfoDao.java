@@ -13,13 +13,13 @@ public interface UserInfoDao {
 	// 아이디 삭제
 	int delete(String userinfoId) throws Exception;
 	
-	// 아이디 정보 저장후 반환
-	UserInfo findUSerInfo(String userinfoId) throws Exception;
+	// 아이디 정보 조회
+	UserInfo findUserInfo(String userinfoId) throws Exception;
 	
-	// List 
+	// 사용자 정보조회
 	List<UserInfo> findUserInfoList() throws Exception;
 	
-	// 아이디 존재여부
+	// 아이디 존재여부(중복체크)
 	int countByUserId(String userinfoId) throws Exception;
 	
 
