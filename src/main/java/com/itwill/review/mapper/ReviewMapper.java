@@ -12,14 +12,14 @@ public interface ReviewMapper {
     
 	//리뷰 생성
 	@Insert("insert into review (review_no, review_content, review_rating, userinfo_id, movie_no) " +
-	        "values (review_review_no_SEQ.nextval, #{review_content}, #{review_rating}, #{userinfo_id}, #{movie_no})")
+	        "values (review_review_no_SEQ.nextval, #{reviewContent}, #{reviewRating}, #{userinfoId}, #{movieNo})")
 	int insertReview(Review review);
 
 	//리뷰 수정
-	@Update("update review set review_content = #{review_content}, review_rating = #{review_rating} " + "where review_no = #{review_no}")
+	@Update("update review set review_content = #{reviewContent}, review_rating = #{reviewRating} " + "where review_no = #{reviewNo}")
 	int updateReview(Review review);
-
+	
 	//리뷰 삭제
-	@Delete("delete from review where review_no = #{review_no}")
+	@Delete("delete from review where review_no = #{reviewNo}")
 	int deleteReview(int reviewNo);
 }
