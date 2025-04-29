@@ -35,7 +35,7 @@ public class UserInfoMapperTestMain {
 
 		int insertResult = userinfoMapper.insertUser(userinfoInsert);
 		System.out.println("결과 :" + insertResult);
-	*/	
+		
 		UserInfo userinfoUpdate = new UserInfo();
         userinfoUpdate.setUserinfoId("test11"); 
         userinfoUpdate.setUserinfoPassword("9999"); 
@@ -45,7 +45,12 @@ public class UserInfoMapperTestMain {
         
         int updateResult = userinfoMapper.updateUser(userinfoUpdate);
         System.out.println("수정 결과: " + updateResult);
+ */	
+		UserInfo userinfoDelete = new UserInfo();
+		userinfoDelete.setUserinfoId("test11");
 		
+		int deleteResult = userinfoMapper.deleteUser("test11");
+		System.out.println("삭제 결과:" + deleteResult);
 		
 		
 
