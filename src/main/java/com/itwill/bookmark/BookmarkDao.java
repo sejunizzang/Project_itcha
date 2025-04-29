@@ -24,7 +24,7 @@ public interface BookmarkDao {
 	/*
 	 * bookmark 영화 하나 delete
 	 */
-	int deleteByMovieNo(int movieNo) throws Exception;
+	int deleteByMovieNo(String sUserinfoId, int movieNo) throws Exception;
 
 	/*
 	 * bookmark 전체 delete
