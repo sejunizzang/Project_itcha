@@ -24,7 +24,7 @@ public interface PurchaseMapper {
 	List<Purchase> findByUserId(String userinfo_Id) throws Exception;
 	
 	// 특정 영화 번호로 구매 목록 조회
-	@Select("select * from purchase where movie_no = #{movie_no}")
+	@Select("select * from purchase where movie_No = #{movie_No}")
 	List<Purchase> findByMovieNo(int movie_No) throws Exception;
 	
 	// 특정 구매 번호로 구매 조회
