@@ -7,8 +7,8 @@ public class Admin {
 	ADMIN_ID       NOT NULL VARCHAR2(50) 
 	ADMIN_PASSWORD NOT NULL VARCHAR2(50) 
 	 */
-	private String admin_id;
-	private String admin_password;
+	private String adminId;
+	private String adminPassword;
 	
 	public Admin() {
 		// TODO Auto-generated constructor stub
@@ -16,29 +16,29 @@ public class Admin {
 	
 	@Override
 	public String toString() {
-		return "Admin [admin_id=" + admin_id + ", admin_password=" + admin_password + "]";
+		return "Admin [admin_id=" + adminId + ", admin_password=" + adminPassword + "]";
 	}
 
-	public Admin(String admin_id, String admin_password) {
+	public Admin(String adminId, String admin_password) {
 		super();
-		this.admin_id = admin_id;
-		this.admin_password = admin_password;
+		this.adminId = adminId;
+		this.adminPassword = admin_password;
 	}
 
-	public String getAdmin_id() {
-		return admin_id;
+	public String getAdminId() {
+		return adminId;
 	}
 
-	public void setAdmin_id(String admin_id) {
-		this.admin_id = admin_id;
+	public void setAdminId(String adminId) {
+		this.adminId = adminId;
 	}
 
-	public String getAdmin_password() {
-		return admin_password;
+	public String getAdminPassword() {
+		return adminPassword;
 	}
 
-	public void setAdmin_password(String admin_password) {
-		this.admin_password = admin_password;
+	public void setAdminPassword(String adminPassword) {
+		this.adminPassword = adminPassword;
 	}
 	
 	
