@@ -1,6 +1,6 @@
 package com.itwill.user;
 
-public class UserInfoDao {
+public interface UserInfoDao {
 	
 	
 
