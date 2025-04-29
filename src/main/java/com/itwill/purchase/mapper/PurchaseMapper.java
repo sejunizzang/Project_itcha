@@ -12,7 +12,7 @@ public interface PurchaseMapper {
 
 	// 구매 추가
 	@Insert("insert into purchase (purchase_No, userinfo_Id, movie_No, movie_Price, purchase_Date) " +
-            "values (#{purchase_No}, #{userinfo_Id}, #{movie_No}, #{movie_Price}, #{purchase_Date})")
+            "values (#{purchaseNo}, #{userinfoId}, #{movieNo}, #{moviePrice}, #{purchaseDate})")
 	int insert(Purchase purchase) throws Exception;
 	
 	// 전체 구매 목록 조회

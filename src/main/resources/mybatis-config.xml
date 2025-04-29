@@ -29,6 +29,7 @@
 	</environments>
 	<mappers>
 		 <mapper class="com.itwill.review.mapper.ReviewMapper"/>
+		 <mapper class="com.itwill.purchase.mapper.PurchaseMapper"/>
 		 <mapper class="com.itwill.admin.mapper.AdminMapper" />
 	</mappers>
 </configuration>
