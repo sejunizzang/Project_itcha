@@ -2,65 +2,70 @@ package com.itwill.review;
 
 public class Review {
 
-	private int review_no;
-	private String review_content;
-	private Double review_rating;
+	private int reviewNo;
+	private String reviewContent;
+	private Double reviewRating;
 	/************* FK ****************/
-	private String userinfo_id;
-	private int movie_no;
-	
+	private String userinfoId;
+	private int movieNo;
+
 	public Review() {
 		// TODO Auto-generated constructor stub
 	}
-	
-	public Review(int review_no, String review_content, Double review_rating, String userinfo_id, int movie_no) {
+
+	public Review(int reviewNo, String reviewContent, Double reviewRating, String userinfoId, int movieNo) {
 		super();
-		this.review_no = review_no;
-		this.review_content = review_content;
-		this.review_rating = review_rating;
-		this.userinfo_id = userinfo_id;
-		this.movie_no = movie_no;
+		this.reviewNo = reviewNo;
+		this.reviewContent = reviewContent;
+		this.reviewRating = reviewRating;
+		this.userinfoId = userinfoId;
+		this.movieNo = movieNo;
 	}
 
-	public int getReview_no() {
-		return review_no;
+	public int getReviewNo() {
+		return reviewNo;
 	}
 
-	public void setReview_no(int review_no) {
-		this.review_no = review_no;
+	public void setReviewNo(int reviewNo) {
+		this.reviewNo = reviewNo;
 	}
 
-	public String getReview_content() {
-		return review_content;
+	public String getReviewContent() {
+		return reviewContent;
 	}
 
-	public void setReview_content(String review_content) {
-		this.review_content = review_content;
+	public void setReviewContent(String reviewContent) {
+		this.reviewContent = reviewContent;
 	}
 
-	public Double getReview_rating() {
-		return review_rating;
+	public Double getReviewRating() {
+		return reviewRating;
 	}
 
-	public void setReview_rating(Double review_rating) {
-		this.review_rating = review_rating;
+	public void setReviewRating(Double reviewRating) {
+		this.reviewRating = reviewRating;
 	}
 
-	public String getUserinfo_id() {
-		return userinfo_id;
+	public String getUserinfoId() {
+		return userinfoId;
 	}
 
-	public void setUserinfo_id(String userinfo_id) {
-		this.userinfo_id = userinfo_id;
+	public void setUserinfoId(String userinfoId) {
+		this.userinfoId = userinfoId;
 	}
 
-	public int getMovie_no() {
-		return movie_no;
+	public int getMovieNo() {
+		return movieNo;
 	}
 
-	public void setMovie_no(int movie_no) {
-		this.movie_no = movie_no;
+	public void setMovieNo(int movieNo) {
+		this.movieNo = movieNo;
 	}
 
-	
+	@Override
+	public String toString() {
+		return "Review [reviewNo=" + reviewNo + ", reviewContent=" + reviewContent + ", reviewRating=" + reviewRating
+				+ ", userinfoId=" + userinfoId + ", movieNo=" + movieNo + "]";
+	}
+
 }

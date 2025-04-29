@@ -16,15 +16,13 @@ public interface BookmarkMapper {
 	 * 보고싶어요에 영화 이미 존재하는지 여부
 	 */
 	@Select("select count(*) as m_count from bookmark where userinfo_id=#{userinfo_id} and movie_no=#{movie_no}")
-	int countByMovieNo(@Param("userinfo_id") String sUserinfoId, @Param("movie_no") int movie_no) throws Exception;
+	int countByMovieNo(@Param("userinfo_id") String sUserinfoId, @Param("movie_no") int movieNo) throws Exception;
 	
 	/*
 	 * bookmark insert
 	 */
-	//@Insert("insert into cart(cart_no,cart_qty,p_no,userid) values(cart_cart_no_SEQ.nextval,#{cart_qty},#{p_no},#{userid})")
-	//int insert(Cart cart) throws Exception;
 	@Insert("insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, #{userinfo_id}, #{movie_no})")
-	int insertByMovieNo(@Param("userinfo_id") String sUserinfoId, @Param("movie_no")  int movie_no) throws Exception;
+	int insertByMovieNo(@Param("userinfo_id") String sUserinfoId, @Param("movie_no")  int movieNo) throws Exception;
 	
 
 	/*
@@ -36,13 +34,13 @@ public interface BookmarkMapper {
 	
 	@ResultMap("bookmarkResultMap")
 	@Select("select * from bookmark b join movie m on b.movie_no = m.movie_no where bookmark_no = #{bookmark_no}")
-	Bookmark findByBookmarkNo(@Param("bookmark_no") int bookmark_no) throws Exception;
+	Bookmark findByBookmarkNo(@Param("bookmark_no") int bookmarkNo) throws Exception;
 	
 	/*
 	 * bookmark 1개 delete
 	 */
 	@Delete("delete from bookmark where userinfo_id = #{userinfo_id} and movie_no = #{movie_no}")
-	int deleteByMovieNo(@Param("movie_no") int movie_no) throws Exception;
+	int deleteByMovieNo(@Param("movie_no") int movieNo) throws Exception;
 
 	/*
 	 * bookmark 전체 delete
