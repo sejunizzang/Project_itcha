@@ -6,7 +6,7 @@ public class MovieService {
 
 	private MovieDao movieDao;
 	public MovieService() throws Exception{
-		movieDao=new MovieDaoImplMybatis();
+		movieDao=new MovieDaoImplMyBatis();
 	}
 		// 전체 영화 보기
 		public List<Movie> movieList() throws Exception {
