@@ -27,8 +27,8 @@ public interface MovieMapper {
 	@Update("update movie "
 			+ "SET movie_title = #{movieTitle}, movie_content = #{movieContent}, movie_detail = #{movieDetail}, movie_genre = #{movieGenre}, movie_runningtime = #{movieRunningtime}, movie_price = #{moviePrice}, movie_img = #{movieImg}"
 			+ "where movie_no = #{movieNo}")
-	int updateMovieByNo(Movie movie);
+	int update(Movie movie);
 	
 	@Delete("delete from movie where movie_no = #{movieNo}")
-	int deleteMovie(@Param("movieNo") Integer movieNo);
+	int delete(@Param("movieNo") Integer movieNo);
 }
