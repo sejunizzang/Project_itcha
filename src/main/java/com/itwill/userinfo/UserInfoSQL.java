@@ -1,4 +1,4 @@
-package com.itwill.user;
+package com.itwill.userinfo;
 
 public class UserInfoSQL {
 	public final static String USERINFO_INSERT = "insert into userinfo(userinfo_id,userinfo_password,userinfo_name,userinfo_email) values(?,?,?,?)";
