@@ -3,72 +3,97 @@ package com.itwill.purchase;
 import java.util.Date;
 
 public class Purchase {
-	private int purchase_no;
+	private int purchase_No;
 	/************** FK ***************/
-	private String userinfo_id;
-	private int movie_no;
-	private int movie_price;
+	private String userinfo_Id;
+	private int movie_No;
+	private int movie_Price;
 	/*********************************/
-	private Date purchase_date;
+	private Date purchase_Date;
 	
 	public Purchase() {
 		// TODO Auto-generated constructor stub
 	}
 
-	public Purchase(int purchase_no, String userinfo_id, int movie_no, int movie_price, Date purchase_date) {
-		super();
-		this.purchase_no = purchase_no;
-		this.userinfo_id = userinfo_id;
-		this.movie_no = movie_no;
-		this.movie_price = movie_price;
-		this.purchase_date = purchase_date;
-	}
 	
-	public int getPurchase_no() {
-		return purchase_no;
+	
+	public Purchase(int purchase_No, String userinfo_Id, int movie_No, int movie_Price, Date purchase_Date) {
+		super();
+		this.purchase_No = purchase_No;
+		this.userinfo_Id = userinfo_Id;
+		this.movie_No = movie_No;
+		this.movie_Price = movie_Price;
+		this.purchase_Date = purchase_Date;
 	}
 
-	public void setPurchase_no(int purchase_no) {
-		this.purchase_no = purchase_no;
+	
+
+	public int getPurchase_No() {
+		return purchase_No;
 	}
 
-	public String getUserinfo_id() {
-		return userinfo_id;
+
+
+	public void setPurchase_No(int purchase_No) {
+		this.purchase_No = purchase_No;
 	}
 
-	public void setUserinfo_id(String userinfo_id) {
-		this.userinfo_id = userinfo_id;
+
+
+	public String getUserinfo_Id() {
+		return userinfo_Id;
 	}
 
-	public int getMovie_no() {
-		return movie_no;
+
+
+	public void setUserinfo_Id(String userinfo_Id) {
+		this.userinfo_Id = userinfo_Id;
 	}
 
-	public void setMovie_no(int movie_no) {
-		this.movie_no = movie_no;
+
+
+	public int getMovie_No() {
+		return movie_No;
 	}
 
-	public int getMovie_price() {
-		return movie_price;
+
+
+	public void setMovie_No(int movie_No) {
+		this.movie_No = movie_No;
 	}
 
-	public void setMovie_price(int movie_price) {
-		this.movie_price = movie_price;
+
+
+	public int getMovie_Price() {
+		return movie_Price;
 	}
 
-	public Date getPurchase_date() {
-		return purchase_date;
+
+
+	public void setMovie_Price(int movie_Price) {
+		this.movie_Price = movie_Price;
 	}
 
-	public void setPurchase_date(Date purchase_date) {
-		this.purchase_date = purchase_date;
+
+
+	public Date getPurchase_Date() {
+		return purchase_Date;
 	}
+
+
+
+	public void setPurchase_Date(Date purchase_Date) {
+		this.purchase_Date = purchase_Date;
+	}
+
+
 
 	@Override
 	public String toString() {
-		return "Purchase [purchase_no=" + purchase_no + ", userinfo_id=" + userinfo_id + ", movie_no=" + movie_no
-				+ ", movie_price=" + movie_price + ", purchase_date=" + purchase_date + "]";
+		return "Purchase [purchase_No=" + purchase_No + ", userinfo_Id=" + userinfo_Id + ", movie_No=" + movie_No
+				+ ", movie_Price=" + movie_Price + ", purchase_Date=" + purchase_Date + "]";
 	}
-	
+
+
 	
 }
