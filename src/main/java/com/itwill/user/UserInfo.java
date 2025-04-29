@@ -1,55 +1,58 @@
 package com.itwill.user;
 
 public class UserInfo {
-	private String userinfo_id;
-	private String userinfo_password;
-	private String userinfo_name;
-	private String userinfo_email;
+	private String userinfoId;
+	private String userinfoPassword;
+	private String userinfoName;
+	private String userinfoEmail;
 
-	public UserInfo(String userinfo_id, String userinfo_password, String userinfo_name, String userinfo_email) {
-		super();
-		this.userinfo_id = userinfo_id;
-		this.userinfo_password = userinfo_password;
-		this.userinfo_name = userinfo_name;
-		this.userinfo_email = userinfo_email;
+	public UserInfo() {
 	}
 
-	public String getUserinfo_id() {
-		return userinfo_id;
+	public UserInfo(String userinfoId, String userinfoPassword, String userinfoName, String userinfoEmail) {
+		this.userinfoId = userinfoId;
+		this.userinfoPassword = userinfoPassword;
+		this.userinfoName = userinfoName;
+		this.userinfoEmail = userinfoEmail;
 	}
 
-	public void setUserinfo_id(String userinfo_id) {
-		this.userinfo_id = userinfo_id;
+	// Getter & Setter
+	public String getUserinfoId() {
+		return userinfoId;
 	}
 
-	public String getUserinfo_password() {
-		return userinfo_password;
+	public void setUserinfoId(String userinfoId) {
+		this.userinfoId = userinfoId;
 	}
 
-	public void setUserinfo_password(String userinfo_password) {
-		this.userinfo_password = userinfo_password;
+	public String getUserinfoPassword() {
+		return userinfoPassword;
 	}
 
-	public String getUserinfo_name() {
-		return userinfo_name;
+	public void setUserinfoPassword(String userinfoPassword) {
+		this.userinfoPassword = userinfoPassword;
 	}
 
-	public void setUserinfo_name(String userinfo_name) {
-		this.userinfo_name = userinfo_name;
+	public String getUserinfoName() {
+		return userinfoName;
 	}
 
-	public String getUserinfo_email() {
-		return userinfo_email;
+	public void setUserinfoName(String userinfoName) {
+		this.userinfoName = userinfoName;
 	}
 
-	public void setUserinfo_email(String userinfo_email) {
-		this.userinfo_email = userinfo_email;
+	public String getUserinfoEmail() {
+		return userinfoEmail;
 	}
 
+	public void setUserinfoEmail(String userinfoEmail) {
+		this.userinfoEmail = userinfoEmail;
+	}
+
+	// toString()
 	@Override
 	public String toString() {
-		return "userInfo [userinfo_id=" + userinfo_id + ", userinfo_password=" + userinfo_password + ", userinfo_name="
-				+ userinfo_name + ", userinfo_email=" + userinfo_email + "]";
+		return "UserInfo [userinfoId=" + userinfoId + ", userinfoPassword=" + userinfoPassword + ", userinfoName="
+				+ userinfoName + ", userinfoEmail=" + userinfoEmail + "]";
 	}
-
 }

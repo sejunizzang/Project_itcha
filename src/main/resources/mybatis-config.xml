@@ -15,6 +15,7 @@
 	<typeAliases>
 		 <typeAlias type="com.itwill.admin.Admin" alias="Admin"/>
 		 <typeAlias type="com.itwill.review.Review" alias="Review"/>
+		 <typeAlias type = "com.itwill.user.UserInfo" alias = "UserInfo"/>
 	</typeAliases>
 	<environments default="development">
 		<environment id="development">
@@ -30,6 +31,7 @@
 	<mappers>
 		 <mapper class="com.itwill.review.mapper.ReviewMapper"/>
 		 <mapper class="com.itwill.admin.mapper.AdminMapper" />
+		 <mapper class = "com.itwill.userinfo.mapper.UserInfoMapper"/>
 	</mappers>
 </configuration>
 
