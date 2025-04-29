@@ -1,6 +1,6 @@
-//test끝
-
 package com.itwill.userinfo;
+
+
 
 import java.util.List;
 
@@ -22,55 +22,49 @@ public class UserInfoDaoImplMyBatis implements UserInfoDao {
 
     @Override
     public int insert(UserInfo userInfo) throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        int rowCount = userInfoMapper.insertUser(userInfo);
-        sqlSession.close();
-        return rowCount;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.insertUser(userInfo);
+        }
     }
 
     @Override
     public int update(UserInfo userInfo) throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        int rowCount = userInfoMapper.updateUser(userInfo);
-        sqlSession.close();
-        return rowCount;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.updateUser(userInfo);
+        }
     }
 
     @Override
     public int delete(String userinfoId) throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        int rowCount = userInfoMapper.deleteUser(userinfoId);
-        sqlSession.close();
-        return rowCount;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.deleteUser(userinfoId);
+        }
     }
 
     @Override
     public UserInfo findUserInfo(String userinfoId) throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        UserInfo userInfo = userInfoMapper.selectUserById(userinfoId);
-        sqlSession.close();
-        return userInfo;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.selectUserById(userinfoId);
+        }
     }
 
     @Override
     public List<UserInfo> findUserInfoList() throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        List<UserInfo> userList = userInfoMapper.selectAllUsers();
-        sqlSession.close();
-        return userList;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.selectAllUsers();
+        }
     }
 
     @Override
     public int countByUserId(String userinfoId) throws Exception {
-        SqlSession sqlSession = sqlSessionFactory.openSession(true);
-        UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-        int count = userInfoMapper.countUserById(userinfoId);
-        sqlSession.close();
-        return count;
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
+            return userInfoMapper.countUserById(userinfoId);
+        }
     }
 }

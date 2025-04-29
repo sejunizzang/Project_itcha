@@ -1,7 +1,7 @@
 package com.itwill.userinfo.test;
 
 import java.io.InputStream;
-import java.util.Properties;
+import java.util.List;
 
 import org.apache.ibatis.io.Resources;
 import org.apache.ibatis.session.SqlSession;
@@ -13,47 +13,40 @@ import com.itwill.userinfo.mapper.UserInfoMapper;
 
 public class UserInfoMapperTestMain {
 
-	public static void main(String[] args) throws Exception {
+    public static void main(String[] args) throws Exception {
+        InputStream inputStream = Resources.getResourceAsStream("mybatis-config.xml");
+        SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(inputStream);
 
-		InputStream myBatisConfigStream = Resources.getResourceAsStream("mybatis-config.xml");
+        try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
+            UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
 
-		SqlSessionFactoryBuilder sqlSessionFactoryBuilder = new SqlSessionFactoryBuilder();
+            // 1. INSERT
+            UserInfo newUser = new UserInfo();
+            newUser.setUserinfoId("test123");
+            newUser.setUserinfoPassword("pass123");
+            newUser.setUserinfoName("임세준1");
+            newUser.setUserinfoEmail("lim@test.com");
 
-		SqlSessionFactory sqlSessionFactory = sqlSessionFactoryBuilder.build(myBatisConfigStream);
+            int insertResult = userInfoMapper.insertUser(newUser);
+            System.out.println("INSERT 결과: " + insertResult);
 
-		SqlSession sqlSession = sqlSessionFactory.openSession(true);
-		System.out.println("# SqlSession 생성: " + sqlSession);
+            // 2. SELECT 단일 사용자
+            UserInfo findUser = userInfoMapper.selectUserById("test123");
+            System.out.println("조회된 사용자: " + findUser.getUserinfoName());
 
-		UserInfoMapper userinfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-		System.out.println("userinfoMapper =" + userinfoMapper);
-/*
-		UserInfo userinfoInsert = new UserInfo();
-		userinfoInsert.setUserinfoId("test12");
-		userinfoInsert.setUserinfoPassword("12345");
-		userinfoInsert.setUserinfoName("테스트이름1"); //
-		userinfoInsert.setUserinfoEmail("test12@example.com");
+            // 3. UPDATE
+            findUser.setUserinfoPassword("newpass");
+            findUser.setUserinfoEmail("new@email.com");
+            int updateResult = userInfoMapper.updateUser(findUser);
+            System.out.println("UPDATE 결과: " + updateResult);
 
-		int insertResult = userinfoMapper.insertUser(userinfoInsert);
-		System.out.println("결과 :" + insertResult);
-		
-		UserInfo userinfoUpdate = new UserInfo();
-        userinfoUpdate.setUserinfoId("test11"); 
-        userinfoUpdate.setUserinfoPassword("9999"); 
-        userinfoUpdate.setUserinfoName("수정"); 
-        userinfoUpdate.setUserinfoEmail("수정@example.com"); 
+            // 4. SELECT 전체 사용자
+            List<UserInfo> userList = userInfoMapper.selectAllUsers();
+            System.out.println("전체 사용자 수: " + userList.size());
 
-        
-        int updateResult = userinfoMapper.updateUser(userinfoUpdate);
-        System.out.println("수정 결과: " + updateResult);
- */	
-		UserInfo userinfoDelete = new UserInfo();
-		userinfoDelete.setUserinfoId("test11");
-		
-		int deleteResult = userinfoMapper.deleteUser("test11");
-		System.out.println("삭제 결과:" + deleteResult);
-		
-		
-
-		sqlSession.close();
-	}
+            // 5. DELETE
+            int deleteResult = userInfoMapper.deleteUser("test123");
+            System.out.println("DELETE 결과: " + deleteResult);
+        }
+    }
 }
