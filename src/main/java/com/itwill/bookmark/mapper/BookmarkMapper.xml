@@ -3,10 +3,10 @@
 <mapper namespace="com.itwill.bookmark.mapper.BookmarkMapper">
 	<resultMap id="bookmarkResultMap"
 		type="com.itwill.bookmark.Bookmark" autoMapping="true">
-		<id column="bookmarkNo" property="bookmarkNo" />
+		<id column="bookmark_no" property="bookmarkNo" />
 		<association property="movie" autoMapping="true"
 			javaType="com.itwill.movie.Movie">
-			<id column="movieNo" property="movieNo" />
+			<id column="movie_no" property="movieNo" />
 		</association>
 	</resultMap>
 
