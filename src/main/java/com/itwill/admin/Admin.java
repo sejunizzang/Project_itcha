@@ -7,7 +7,7 @@ public class Admin {
 	ADMIN_ID       NOT NULL VARCHAR2(50) 
 	ADMIN_PASSWORD NOT NULL VARCHAR2(50) 
 	 */
-	private String admin_id;
+	private String adminId;
 	private String admin_password;
 	
 	public Admin() {
@@ -16,21 +16,21 @@ public class Admin {
 	
 	@Override
 	public String toString() {
-		return "Admin [admin_id=" + admin_id + ", admin_password=" + admin_password + "]";
+		return "Admin [admin_id=" + adminId + ", admin_password=" + admin_password + "]";
 	}
 
 	public Admin(String admin_id, String admin_password) {
 		super();
-		this.admin_id = admin_id;
+		this.adminId = admin_id;
 		this.admin_password = admin_password;
 	}
 
 	public String getAdmin_id() {
-		return admin_id;
+		return adminId;
 	}
 
 	public void setAdmin_id(String admin_id) {
-		this.admin_id = admin_id;
+		this.adminId = admin_id;
 	}
 
 	public String getAdmin_password() {
