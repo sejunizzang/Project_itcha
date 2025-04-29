@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itwill.bookmark.mapper.BookmarkMapper">
+	<resultMap id="bookmarkResultMap"
+		type="com.itwill.bookmark.Bookmark" autoMapping="true">
+		<id column="bookmark_no" property="bookmark_no" />
+		<association property="movie" autoMapping="true"
+			javaType="com.itwill.movie.Movie">
+			<id column="movie_no" property="movie_no" />
+		</association>
+	</resultMap>
+
+</mapper>
