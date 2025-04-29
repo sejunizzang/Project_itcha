@@ -1,4 +1,4 @@
---review update (리뷰작성)
+--review update (리뷰 수정)
 update review set review_content = '리뷰 테스트', review_rating = 4.4 where review_no = 1;
 
 --review delete (리뷰 삭제)
