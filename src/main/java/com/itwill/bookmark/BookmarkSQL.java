@@ -20,7 +20,7 @@ public class BookmarkSQL {
 	/*****************************************************
 	BOOKMARK_COUNT_BY_USERINFO_ID_MOVIE_NO (보고싶어요 목록에 영화 있는지 여부)
 	 *****************************************************/
-	public static final String BOOKMARK_COUNT_BY_USERINFO_ID_MOVIE_NO = "select count(*) as m_count from bookmark where userifo_id=? and movie_no=?";
+	public static final String BOOKMARK_COUNT_BY_USERINFO_ID_MOVIE_NO = "select count(*) as m_count from bookmark where userinfo_id=? and movie_no=?";
 	
 	 /*****************************************************
 	BOOKMARK_DELETE_BY_MOVIE_NO (보고싶어요 목록에서 영화 하나 삭제하기)

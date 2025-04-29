@@ -12,7 +12,7 @@ public interface BookmarkDao {
 	/*
 	 * bookmark insert
 	 */
-	int insert(String sUserinfoId, int movie_no) throws Exception;
+	int insertByMovieNo(String sUserinfoId, int movie_no) throws Exception;
 
 	/*
 	 * bookmark list
