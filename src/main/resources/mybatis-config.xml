@@ -14,8 +14,11 @@
 	</settings>
 	<typeAliases>
 		 <typeAlias type="com.itwill.admin.Admin" alias="Admin"/>
+		 <typeAlias type="com.itwill.movie.Movie" alias="Movie"/>
+		 <typeAlias type="com.itwill.purchase.Purchase" alias="Purchase"/>
 		 <typeAlias type="com.itwill.review.Review" alias="Review"/>
 		 <typeAlias type = "com.itwill.userinfo.UserInfo" alias = "UserInfo"/>
+		 <typeAlias type = "com.itwill.bookmark.Bookmark" alias = "Bookmark"/>
 	</typeAliases>
 	<environments default="development">
 		<environment id="development">
@@ -29,10 +32,12 @@
 		</environment>
 	</environments>
 	<mappers>
+		 <mapper class="com.itwill.movie.mapper.MovieMapper"/>
 		 <mapper class="com.itwill.review.mapper.ReviewMapper"/>
 		 <mapper class="com.itwill.purchase.mapper.PurchaseMapper"/>
 		 <mapper class="com.itwill.admin.mapper.AdminMapper" />
 		 <mapper class = "com.itwill.userinfo.mapper.UserInfoMapper"/>
+		 <mapper class ="com.itwill.bookmark.mapper.BookmarkMapper"/>
 	</mappers>
 </configuration>
 
