@@ -26,6 +26,7 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 		ReviewMapper reviewMapper = sqlSession.getMapper(ReviewMapper.class);
 		int rowCount = reviewMapper.insertReview(review);
 		sqlSession.close();
+		//업데이트 되는 행 반환 (성공하면 1 실패하면 0 출력)
 		return rowCount;
 	}
 
@@ -36,16 +37,18 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 		ReviewMapper reviewMapper = sqlSession.getMapper(ReviewMapper.class);
 		int rowCount = reviewMapper.updateReview(review);
 		sqlSession.close();
+		//업데이트 되는 행 반환 (성공하면 1 실패하면 0 출력)
 		return rowCount;
 	}
 
 	//리뷰 삭제
 	@Override
-	public int remove(int review_no) throws Exception {
+	public int remove(int reviewNo) throws Exception {
 		SqlSession sqlSession = sqlSessionFactory.openSession(true);
 		ReviewMapper reviewMapper = sqlSession.getMapper(ReviewMapper.class);
-		int rowCount = reviewMapper.deleteReview(review_no);
+		int rowCount = reviewMapper.deleteReview(reviewNo);
 		sqlSession.close();
+		//업데이트 되는 행 반환 (성공하면 1 실패하면 0 출력)
 		return rowCount;
 	}
 

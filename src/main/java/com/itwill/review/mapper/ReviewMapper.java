@@ -16,11 +16,10 @@ public interface ReviewMapper {
 	int insertReview(Review review);
 
 	//리뷰 수정
-	@Update("update review set review_content = #{review_content}, review_rating = #{review_rating} " +
-	        "where review_no = #{review_no}")
+	@Update("update review set review_content = #{review_content}, review_rating = #{review_rating} " + "where review_no = #{review_no}")
 	int updateReview(Review review);
 
 	//리뷰 삭제
 	@Delete("delete from review where review_no = #{review_no}")
-	int deleteReview(int review_no);
+	int deleteReview(int reviewNo);
 }

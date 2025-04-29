@@ -11,5 +11,5 @@ public interface ReviewDao {
 	int update(Review review) throws Exception;
 
 	//리뷰 삭제
-	int remove(int review_no) throws Exception;
+	int remove(int reviewNo) throws Exception;
 }

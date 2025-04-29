@@ -21,8 +21,8 @@ public class ReviewService {
 	}
 
 	//리뷰 삭제
-	public int removeReview(int review_no) throws Exception {
-		return reviewDao.remove(review_no);
+	public int removeReview(int reviewNo) throws Exception {
+		return reviewDao.remove(reviewNo);
 	}
 
 }
