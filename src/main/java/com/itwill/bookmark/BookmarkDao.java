@@ -12,7 +12,6 @@ public interface BookmarkDao {
 	/*
 	 * bookmark insert
 	 */
-
 	int insert(String sUserinfoId, int movie_no) throws Exception;
 
 	/*
@@ -20,7 +19,6 @@ public interface BookmarkDao {
 	 */
 	List<Bookmark> findByUserId(String userId) throws Exception;
 
-	
 	Bookmark findByBookmarkNo(int bookmark_no) throws Exception;
 	
 	
@@ -34,20 +32,4 @@ public interface BookmarkDao {
 	 */
 	int deleteByUserId(String sUserinfoId) throws Exception;
 
-
-	
-	
-//	/*
-//	 * bookmark add update(상품에서카트추가시update)
-//	 
-//	int updateByProductNo(String sUserId, int p_no, int cart_qty) throws Exception;
-//
-//	//int updateByProductNo(Cart cart) throws Exception;
-//
-//	/*
-//	 * cart update(카트리스트에서 수정)
-//	 */
-//	int updateByCartNo(int cart_no, int cart_qty) throws Exception;
-//
-//	//int updateByCartNo(Cart cart) throws Exception;
 }
