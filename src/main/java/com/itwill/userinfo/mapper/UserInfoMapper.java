@@ -1,7 +1,8 @@
 package com.itwill.user.mapper;
 
 import java.util.List;
-import org.apache.ibatis.annotations.*;
+
+
 
 import com.itwill.user.UserInfo;
 

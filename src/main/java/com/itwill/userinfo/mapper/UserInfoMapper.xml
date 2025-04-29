@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.itwill.user.mapper.UserInfoMapper">
+
+    <insert id="insertUser" parameterType="UserInfo">
+        INSERT INTO userinfo (userinfo_id, userinfo_password, userinfo_name, userinfo_email)
+        VALUES (#{userinfoId}, #{userinfoPassword}, #{userinfoName}, #{userinfoEmail})
+    </insert>
+
+    <update id="updateUser" parameterType="UserInfo">
+        UPDATE userinfo
+        SET userinfo_password = #{userinfoPassword},
+            userinfo_name = #{userinfoName},
+            userinfo_email = #{userinfoEmail}
+        WHERE userinfo_id = #{userinfoId}
+    </update>
+
+    <delete id="deleteUser" parameterType="String">
+        DELETE FROM userinfo
+        WHERE userinfo_id = #{userinfoId}
+    </delete>
+
+    <select id="selectUserById" parameterType="String" resultType="UserInfo">
+        SELECT userinfo_id, userinfo_password, userinfo_name, userinfo_email
+        FROM userinfo
+        WHERE userinfo_id = #{userinfoId}
+    </select>
+
+    <select id="selectAllUsers" resultType="UserInfo">
+        SELECT userinfo_id, userinfo_password, userinfo_name, userinfo_email
+        FROM userinfo
+    </select>
+
+    <select id="countUserById" parameterType="String" resultType="int">
+        SELECT COUNT(*)
+        FROM userinfo
+        WHERE userinfo_id = #{userinfoId}
+    </select>
+
+</mapper>
