@@ -7,12 +7,12 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public class UserInfoDaoImpl implements UserInfoDao {
+public class UserInfoDaoImplMyBatis implements UserInfoDao {
 
     private final UserInfoMapper userInfoMapper;
 
     @Autowired
-    public UserInfoDaoImpl(UserInfoMapper userInfoMapper) {
+    public UserInfoDaoImplMyBatis(UserInfoMapper userInfoMapper) {
         this.userInfoMapper = userInfoMapper;
     }
 
