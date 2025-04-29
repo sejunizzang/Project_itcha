@@ -1,6 +1,6 @@
 
 -- 보고싶어요에 이미 영화 있는지 여부
-select count(*) as m_count from bookmark where userifo_id=? and movie_no=?
+select count(*) as m_count from bookmark where userifo_id='sejun1' and movie_no=1;
 
 
 -- select bookmark (회원ID로 전체 보고싶어요 목록 보기)
