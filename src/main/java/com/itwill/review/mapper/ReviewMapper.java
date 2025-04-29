@@ -27,14 +27,14 @@ public interface ReviewMapper {
 	int deleteReview(int reviewNo);
 	
 	// 리뷰 전체 조회
-    @Select("SELECT * FROM review")
+    @Select("select review_no, review_content, review_rating, userinfo_id, movie_no from review")
     List<Review> selectAllReviews();
 
     // 특정 유저가 작성한 리뷰 전체 조회
-    @Select("SELECT * FROM review WHERE userinfo_id = #{userinfoId}")
+    @Select("select review_no, review_content, review_rating, userinfo_id, movie_no from review where userinfo_id = #{userinfoId}")
     List<Review> selectReviewsByUserinfoId(String userinfoId);
 
     // 특정 영화에 작성된 리뷰 전체 조회
-    @Select("SELECT * FROM review WHERE movie_no = #{movieNo}")
+    @Select("SELECT review_no, review_content, review_rating, userinfo_id, movie_no from review where movie_no = #{movieNo}")
     List<Review> selectReviewsByMovieNo(int movieNo);
 }

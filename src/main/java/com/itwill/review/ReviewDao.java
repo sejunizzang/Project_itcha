@@ -14,11 +14,12 @@ public interface ReviewDao {
 	int remove(int reviewNo) throws Exception;
 	
 	// 리뷰 전체 조회
-    List<Review> findAllReviews() throws Exception;
+	List<Review> findAllReviews() throws Exception;
 
     // 특정 유저의 리뷰 조회
     List<Review> findByUserinfoId(String userinfoId) throws Exception;
 
     // 특정 영화의 리뷰 조회
     List<Review> findByMovieNo(int movieNo) throws Exception;
+
 }

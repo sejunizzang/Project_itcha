@@ -26,7 +26,7 @@ public class ReviewService {
 	}
 	
 	// 리뷰 전체 조회
-    public List<Review> getAllReviews() throws Exception {
+	public List<Review> getAllReviews() throws Exception {
         return reviewDao.findAllReviews();
     }
 
@@ -39,4 +39,5 @@ public class ReviewService {
     public List<Review> getReviewsByMovieNo(int movieNo) throws Exception {
         return reviewDao.findByMovieNo(movieNo);
     }
+
 }
