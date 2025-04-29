@@ -22,6 +22,7 @@ update movie
 set movie_title = '수정제목1',
     movie_content = '수정내용1',
     movie_detail = '나배우',
+    
     movie_genre = '로맨스',
     movie_runningtime = 110,
     movie_price = 9500
