@@ -4,8 +4,8 @@ import java.util.List;
 
 public interface PurchaseDao {
 	
-	// 구매(추가)
-	int insert(Purchase purchase) throws Exception;
+	// 구매 추가
+	int add(Purchase purchase) throws Exception;
 	
 	// 전체 구매 목록 조회
 	List<Purchase> findAllPurchase() throws Exception;

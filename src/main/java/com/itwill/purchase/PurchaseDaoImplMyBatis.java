@@ -18,7 +18,7 @@ public class PurchaseDaoImplMyBatis implements PurchaseDao {
     }
     
     @Override
-    public int insert(Purchase purchase) throws Exception {
+    public int add(Purchase purchase) throws Exception {
     	SqlSession sqlSession = sqlSessionFactory.openSession(true);
         PurchaseMapper purchaseMapper = sqlSession.getMapper(PurchaseMapper.class);
         int rowCount = purchaseMapper.insert(purchase);
