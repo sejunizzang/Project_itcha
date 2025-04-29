@@ -40,7 +40,7 @@ public interface BookmarkMapper {
 	 * bookmark 1개 delete
 	 */
 	@Delete("delete from bookmark where userinfo_id = #{userinfo_id} and movie_no = #{movie_no}")
-	int deleteByMovieNo(@Param("movie_no") int movieNo) throws Exception;
+	int deleteByMovieNo(@Param("userinfo_id") String sUserinfoId, @Param("movie_no") int movieNo) throws Exception;
 
 	/*
 	 * bookmark 전체 delete
