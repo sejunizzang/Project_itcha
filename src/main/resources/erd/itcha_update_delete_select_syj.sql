@@ -17,8 +17,8 @@ select * from movie;
 --movie delete
 delete from movie where movie_no = 2;
 
---movie search(제목)
+--movie select(제목)
 select * from movie where movie_title like '%영화%';
 
---movie search(장르)
+--movie select(장르)
 select * from movie where movie_genre like '%액션%';
