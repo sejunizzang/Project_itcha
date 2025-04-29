@@ -20,8 +20,7 @@ public interface BookmarkDao {
 	List<Bookmark> findByUserId(String userId) throws Exception;
 
 	Bookmark findByBookmarkNo(int bookmark_no) throws Exception;
-	
-	
+
 	/*
 	 * bookmark 영화 하나 delete
 	 */
