@@ -8,7 +8,7 @@ public class BookmarkService {
 	}
 	
 	/*
-	 * 보고싶어요에 추가 전 중복 여부 확인 후 목록에 추가
+	 * 찜 중복 여부 확인 후 목록에 추가
 	 */
 	public int addBookmark(String sUserinfoId, int movieNo)throws Exception {
 		int count = bookmarkDao.countByMovieNo(sUserinfoId, movieNo);
