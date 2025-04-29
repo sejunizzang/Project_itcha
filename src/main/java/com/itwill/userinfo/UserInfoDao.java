@@ -1,4 +1,4 @@
-package com.itwill.user;
+package com.itwill.userinfo;
 
 public interface UserInfoDao {
 	
