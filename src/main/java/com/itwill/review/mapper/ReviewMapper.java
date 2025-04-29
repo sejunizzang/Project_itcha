@@ -1,4 +1,4 @@
-package com.itwill.mapper;
+package com.itwill.review.mapper;
 
 import org.apache.ibatis.annotations.Delete;
 import org.apache.ibatis.annotations.Insert;
