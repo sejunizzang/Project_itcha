@@ -12,7 +12,7 @@ public class AdminTestMain {
 	
 	@Test
 	void testInsert() throws Exception {
-		Admin insertAdmin = new Admin("admin1", "admin1234");
+		Admin insertAdmin = new Admin("admin2", "admin1234");
 		int insertResult = adminDao.insert(insertAdmin);
 		System.out.println("Admin 생성: " + insertResult);
 	}

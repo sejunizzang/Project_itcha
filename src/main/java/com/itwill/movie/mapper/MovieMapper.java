@@ -19,7 +19,7 @@ public interface MovieMapper {
 	@SelectKey(
 			before=true,
 			resultType = java.lang.Integer.class,
-			keyProperty = "movieId",
+			keyProperty = "movieNo",
 			statement = "select movie_movie_no_SEQ.nextval from dual"
 			)
 	int insert(Movie movie);
