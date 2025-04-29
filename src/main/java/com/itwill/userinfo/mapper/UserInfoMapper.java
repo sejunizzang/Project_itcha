@@ -27,3 +27,4 @@ public interface UserInfoMapper {
     @Select("SELECT COUNT(*) FROM userinfo WHERE userinfo_id=#{userinfoId}")
     int countUserById(String userinfoId);
 }
+
