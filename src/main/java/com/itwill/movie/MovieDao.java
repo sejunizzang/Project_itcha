@@ -14,15 +14,15 @@ public interface MovieDao {
 	int update(Movie movie) throws Exception;
 
 	// movie delete(삭제)
-	int delete(int movie_no) throws Exception;
+	int delete(int movieNo) throws Exception;
 
 	// 영화 번호로 검색
-	Movie findByMovieNo(int movie_no) throws Exception;
+	Movie findByMovieNo(int movieNo) throws Exception;
 
 	// 영화 제목 검색
-	List<Movie> findByMovieTitle(String movie_title) throws Exception;
+	List<Movie> findByMovieTitle(String movieTitle) throws Exception;
 
 	// 영화 장르 검색
-	List<Movie> findByMovieGenre(String movie_genre) throws Exception;
+	List<Movie> findByMovieGenre(String movieGenre) throws Exception;
 
 }
