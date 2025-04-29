@@ -1,5 +1,5 @@
 --review update (리뷰 수정)
-update review set review_content = '리뷰 테스트', review_rating = 4.4 where review_no = 1;
+update review set review_content = '리뷰update', review_rating = 4.4 where review_no = 1;
 
 --review delete (리뷰 삭제)
 delete from review where review_no = 2;
@@ -10,10 +10,10 @@ select review_no, review_content, review_rating, userinfo_id, movie_no from revi
 --review select by userinfo_id (유저 1명의 작성한 리뷰 전체보기)
 select review_no, review_content, review_rating, movie_no from review where userinfo_id = 'sejun1';
 
---review select by movie_no (영화에 작성된 리뷰 전체보기)
+--review select by movie_no (영화에 작성된 유저 리뷰 전체보기)
 select review_no, review_content, review_rating, movie_no from review where movie_no = 1;
 
---유저id와 영화제목까지 함께 출력
+--join 예시(유저id와 영화제목 join)
 SELECT 
     r.review_no,
     r.review_content,

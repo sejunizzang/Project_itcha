@@ -19,9 +19,7 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 						.build(Resources.getResourceAsStream("mybatis-config.xml"));
 	}
 
-	/*
-	 * 리뷰 추가
-	 */
+	//리뷰 생성
 	@Override
 	public int create(Review review) throws Exception {
 		SqlSession sqlSession = sqlSessionFactory.openSession(true);
@@ -31,9 +29,7 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 		return rowCount;
 	}
 
-	/*
-	 * 리뷰 수정
-	 */
+	//리뷰 수정
 	@Override
 	public int update(Review review) throws Exception {
 		SqlSession sqlSession = sqlSessionFactory.openSession(true);
@@ -43,9 +39,7 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 		return rowCount;
 	}
 
-	/*
-	 * 리뷰 삭제
-	 */
+	//리뷰 삭제
 	@Override
 	public int remove(int review_no) throws Exception {
 		SqlSession sqlSession = sqlSessionFactory.openSession(true);
