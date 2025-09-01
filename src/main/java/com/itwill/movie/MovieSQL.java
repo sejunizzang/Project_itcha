@@ -8,4 +8,5 @@ public class MovieSQL {
     public static final String DELETE_MOVIE = "delete from movie where movie_no = ?";
     public static final String SELECT_MOVIE_BY_TITLE = "select * from movie where movie_title like ?";
     public static final String SELECT_MOVIE_BY_GENRE = "select * from movie where movie_genre like ?";
+    public static final String SELECT_MOVIE_BY_TITLE_OR_GENRE = "select * from movie where movie_title like ? or movie_genre like ?";
 }

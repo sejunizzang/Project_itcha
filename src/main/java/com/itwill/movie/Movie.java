@@ -1,8 +1,5 @@
 package com.itwill.movie;
 
-import lombok.Builder;
-
-@Builder
 public class Movie {
 
 	private int movieNo;

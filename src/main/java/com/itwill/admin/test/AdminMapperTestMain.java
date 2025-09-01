@@ -51,9 +51,18 @@ public class AdminMapperTestMain {
 
         int result = adminMapper.insert(admin);
         System.out.println("삽입 결과 : " + result);
-
+        
         /*
-		 * 6. SqlSession close
+         * 6. AdminMapper 사용해서 findAdminById 실행
+         */
+        Admin findAdmin = adminMapper.findAdminById("admin1");
+        if(findAdmin != null)
+        	System.out.println("조회 결과: " + findAdmin.getAdminId() + ", " + findAdmin.getAdminPassword());
+        else
+        	System.out.println("조회 결과: 실패");
+        
+        /*
+		 * 7. SqlSession close
 		 */
 		sqlSession.close();
     }

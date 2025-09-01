@@ -7,6 +7,7 @@ import org.apache.ibatis.annotations.Insert;
 import org.apache.ibatis.annotations.Param;
 import org.apache.ibatis.annotations.ResultMap;
 import org.apache.ibatis.annotations.Select;
+import org.apache.ibatis.annotations.SelectKey;
 
 import com.itwill.bookmark.Bookmark;
 
@@ -21,7 +22,13 @@ public interface BookmarkMapper {
 	/*
 	 * bookmark insert
 	 */
-	@Insert("insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, #{userinfoId}, #{movieNo})")
+	@Insert("insert into bookmark(bookmark_no, userinfo_id, movie_no) values(#{bookmarkNo}, #{userinfoId}, #{movieNo})")
+	@SelectKey(
+			before=true,
+			resultType = java.lang.Integer.class,
+			keyProperty = "bookmarkNo",
+			statement = "select bookmark_bookmark_no_SEQ.nextval from dual"
+			)
 	int insertByMovieNo(@Param("userinfoId") String sUserinfoId, @Param("movieNo")  int movieNo) throws Exception;
 	
 
@@ -30,7 +37,7 @@ public interface BookmarkMapper {
 	 */
 	@ResultMap("bookmarkResultMap")
 	@Select("select b.*, m.* from bookmark b join movie m on b.movie_no = m.movie_no where userinfo_id = #{userinfoId}")
-	List<Bookmark> findByUserId(@Param("userinfoId") String userId) throws Exception;
+	List<Bookmark> findByUserId(@Param("userinfoId") String sUserinfoId) throws Exception;
 	
 	@ResultMap("bookmarkResultMap")
 	@Select("select * from bookmark b join movie m on b.movie_no = m.movie_no where bookmark_no = #{bookmarkNo}")

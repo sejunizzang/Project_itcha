@@ -21,5 +21,11 @@ public interface ReviewDao {
 
     // 특정 영화의 리뷰 조회
     List<Review> findByMovieNo(int movieNo) throws Exception;
+    
+    // 특정 리뷰 번호로 리뷰 조회
+    Review findByReviewNo(int reviewNo) throws Exception;
 
+    // 유저가 특정 영화에 작성한 리뷰 조회
+    Review findByUserIdAndMovieNo(String userId, int movieNo) throws Exception;
+    
 }

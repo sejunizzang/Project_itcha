@@ -28,4 +28,17 @@ public class AdminDaoImplMyBatis implements AdminDao {
 		return insertResult;
 	}
 	
+	/*
+	 * 관리자 Id로 로그인 정보 찾기
+	 */
+	@Override
+	public Admin findAdminById(String adminId) throws Exception {
+		SqlSession sqlSession = sqlSessionFactory.openSession(true);
+		AdminMapper adminMapper = sqlSession.getMapper(AdminMapper.class);
+		Admin admin = adminMapper.findAdminById(adminId);
+		sqlSession.close();
+				
+		return admin;
+	}
+	
 }

@@ -80,5 +80,25 @@ public class ReviewDaoImplMyBatis implements ReviewDao {
 		sqlSession.close();
 		return reviews;
 	}
+	
+	// 리뷰 번호로 단일 리뷰 조회
+	@Override
+	public Review findByReviewNo(int reviewNo) throws Exception {
+	    SqlSession sqlSession = sqlSessionFactory.openSession();
+	    ReviewMapper mapper = sqlSession.getMapper(ReviewMapper.class);
+	    Review review = mapper.selectReviewByNo(reviewNo);
+	    sqlSession.close();
+	    return review;
+	}
+	
+	// 유저가 이미 작성한 리뷰 여부 확인
+	@Override
+	public Review findByUserIdAndMovieNo(String userId, int movieNo) throws Exception {
+	    SqlSession sqlSession = sqlSessionFactory.openSession();
+	    ReviewMapper mapper = sqlSession.getMapper(ReviewMapper.class);
+	    Review review = mapper.selectReviewByUserIdAndMovieNo(userId, movieNo);
+	    sqlSession.close();
+	    return review;
+	}
 
 }

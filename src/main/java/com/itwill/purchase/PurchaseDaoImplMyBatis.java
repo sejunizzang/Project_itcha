@@ -66,4 +66,14 @@ public class PurchaseDaoImplMyBatis implements PurchaseDao {
         
         return purchase;
     }
+    
+    @Override
+    public int countByUserIdAndMovieNo(String userinfoId, int movieNo) throws Exception {
+    	SqlSession sqlSession = sqlSessionFactory.openSession(true);
+    	PurchaseMapper purchaseMapper = sqlSession.getMapper(PurchaseMapper.class);
+    	int count = purchaseMapper.countByUserIdandMovieNo(userinfoId, movieNo);
+    	sqlSession.close();
+    	
+    	return count;
+    }
 }

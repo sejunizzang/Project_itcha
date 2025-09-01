@@ -10,13 +10,14 @@ public class Purchase {
 	private int moviePrice;
 	/*********************************/
 	private Date purchaseDate;
-	
+
+	// 영화제목 (조회용으로만 사용할 필드)
+	private String movieTitle;
+
 	public Purchase() {
 		// TODO Auto-generated constructor stub
 	}
 
-	
-	
 	public Purchase(int purchaseNo, String userinfoId, int movieNo, int moviePrice, Date purchaseDate) {
 		super();
 		this.purchaseNo = purchaseNo;
@@ -26,12 +27,10 @@ public class Purchase {
 		this.purchaseDate = purchaseDate;
 	}
 
-
-
 	@Override
 	public String toString() {
 		return "Purchase [purchaseNo=" + purchaseNo + ", userinfoId=" + userinfoId + ", movieNo=" + movieNo
-				+ ", moviePrice=" + moviePrice + ", purchaseDate=" + purchaseDate + "]";
+				+ ", moviePrice=" + moviePrice + ", purchaseDate=" + purchaseDate + ", movieTitle=" + movieTitle + "]";
 	}
 
 	public int getPurchaseNo() {
@@ -73,7 +72,13 @@ public class Purchase {
 	public void setPurchaseDate(Date purchaseDate) {
 		this.purchaseDate = purchaseDate;
 	}
-
-
 	
+	public String getMovieTitle() {
+		return movieTitle;
+	}
+	
+	public void setMovieTitle(String movieTitle) {
+		this.movieTitle = movieTitle;
+	}
+
 }

@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url('/image/signup-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #000; /* 배경을 검정으로 */
+  color: white;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 60px;
+  }
+
+.signup-container,
+.login-container {
+  max-width: 360px;
+  margin: 80px auto;
+  background: rgba(0, 0, 0, 0.6); /* 반투명 검정 */
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
+}
+
+.signup-container h2,
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.signup-container input[type="text"],
+.signup-container input[type="password"],
+.signup-container input[type="email"],
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 16px 0;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+  line-height: normal;
+  vertical-align: middle;
+}
+
+.signup-container input[type="text"]::placeholder,
+.signup-container input[type="email"]::placeholder,
+.signup-container input[type="password"]::placeholder,
+.login-container input[type="text"]::placeholder,
+.login-container input[type="password"]::placeholder {
+  color: #aaa;
+}
+
+.signup-container button,
+.signup-container input[type="submit"],
+.login-container input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  background-color: #888;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.signup-container button:hover,
+.signup-container input[type="submit"]:hover,
+.login-container input[type="submit"]:hover {
+  background-color: #e52660;
+}
+
+.signup-container button {
+  margin-top: 8px;
+}

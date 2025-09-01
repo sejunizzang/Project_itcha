@@ -6,4 +6,6 @@ insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmar
 insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, 'sejun2', 1);
 insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, 'sejun2', 2);
 
+insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, 'sejun3', 1);
+insert into bookmark(bookmark_no, userinfo_id, movie_no) values(bookmark_bookmark_no_SEQ.nextval, 'sejun3', 2);
 

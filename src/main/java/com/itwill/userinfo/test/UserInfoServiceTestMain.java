@@ -22,7 +22,7 @@ public class UserInfoServiceTestMain {
         boolean isExistBefore = userInfoService.isUserIdExist(testId);
         System.out.println("생성 전 ID 존재 여부: " + isExistBefore);
 
-        // 회원 생성 (중복 체크 포함)
+        // 회원 생성 중복 체크 포함
         System.out.println("\n===== 2. 회원 생성 테스트 =====");
         if (!isExistBefore) {
             int createResult = userInfoService.create(user);

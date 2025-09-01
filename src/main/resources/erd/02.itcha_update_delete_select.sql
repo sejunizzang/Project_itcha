@@ -63,3 +63,7 @@ SELECT
 FROM review r
 JOIN userinfo u ON r.userinfo_id = u.userinfo_id
 JOIN movie m ON r.movie_no = m.movie_no;
+
+/***************************ADMIN***************************/
+--admin find admin by Id
+select * from admin where admin_id = 'admin1'';

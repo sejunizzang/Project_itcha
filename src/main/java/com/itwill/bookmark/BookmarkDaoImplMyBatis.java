@@ -50,12 +50,12 @@ public class BookmarkDaoImplMyBatis implements BookmarkDao {
 	 * bookmark list
 	 */
 	@Override
-	public List<Bookmark> findByUserId(String userId) throws Exception {
+	public List<Bookmark> findByUserId(String sUserinfoId) throws Exception {
 		List<Bookmark> bookmarkList = new ArrayList<Bookmark>();
 		SqlSession sqlSession= 
 				sqlSessionFactory.openSession(true);
 		BookmarkMapper bookmarkMapper = sqlSession.getMapper(BookmarkMapper.class);
-		bookmarkList = bookmarkMapper.findByUserId(userId);
+		bookmarkList = bookmarkMapper.findByUserId(sUserinfoId);
 		sqlSession.close();
 		return bookmarkList;
 	}

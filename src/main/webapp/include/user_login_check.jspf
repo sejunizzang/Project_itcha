@@ -1,0 +1,11 @@
+<%@page import="com.itwill.userinfo.UserInfo"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%
+	String userId = (String)session.getAttribute("userId");
+	UserInfo userInfo = (UserInfo)session.getAttribute("userInfo");
+	if(userInfo==null){
+		response.sendRedirect("itcha_main.jsp");
+		return;
+	}
+%>  

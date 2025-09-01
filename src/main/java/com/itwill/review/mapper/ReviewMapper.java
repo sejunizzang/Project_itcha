@@ -5,6 +5,7 @@ import java.util.List;
 import org.apache.ibatis.annotations.Delete;
 import org.apache.ibatis.annotations.Insert;
 import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Param;
 import org.apache.ibatis.annotations.Select;
 import org.apache.ibatis.annotations.Update;
 
@@ -37,4 +38,12 @@ public interface ReviewMapper {
     // 특정 영화에 작성된 리뷰 전체 조회
     @Select("SELECT review_no, review_content, review_rating, userinfo_id, movie_no from review where movie_no = #{movieNo}")
     List<Review> selectReviewsByMovieNo(int movieNo);
+    
+    // 리뷰 번호로 단일 리뷰 조회
+    @Select("SELECT review_no, review_content, review_rating, userinfo_id, movie_no FROM review WHERE review_no = #{reviewNo}")
+    Review selectReviewByNo(int reviewNo);
+    
+    // 특정 유저가 특정 영화에 작성한 리뷰 여부 확인
+    @Select("SELECT review_no, review_content, review_rating, userinfo_id, movie_no FROM review WHERE userinfo_id = #{userId} AND movie_no = #{movieNo}")
+    Review selectReviewByUserIdAndMovieNo(@Param("userId") String userId, @Param("movieNo") int movieNo);
 }

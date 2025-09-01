@@ -17,7 +17,7 @@ public interface BookmarkDao {
 	/*
 	 * bookmark list
 	 */
-	List<Bookmark> findByUserId(String userId) throws Exception;
+	List<Bookmark> findByUserId(String sUserinfoId) throws Exception;
 
 	Bookmark findByBookmarkNo(int bookmarkNo) throws Exception;
 

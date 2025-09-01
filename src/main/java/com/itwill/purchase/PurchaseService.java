@@ -34,4 +34,9 @@ public class PurchaseService {
 	public Purchase getPurchaseByPurchaseNo(int purchase_No) throws Exception {
 		return purchaseDao.findByPurchaseNo(purchase_No);
 	}
+	
+	// 특정 사용자 ID + 영화 번호로 구매 내역 존재 여부 확인
+	public boolean isAlreadyPurchased(String userinfoId, int movieNo) throws Exception {
+		return purchaseDao.countByUserIdAndMovieNo(userinfoId, movieNo) > 0;
+	}
 }

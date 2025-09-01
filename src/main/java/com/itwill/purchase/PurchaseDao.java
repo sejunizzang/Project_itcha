@@ -18,5 +18,7 @@ public interface PurchaseDao {
 	
 	// 특정 구매 번호로 구매 조회
 	Purchase findByPurchaseNo(int purchase_No) throws Exception;
-
+	
+	// 특정 사용자 ID + 영화 번호로 구매 내역 존재 여부 확인
+	int countByUserIdAndMovieNo(String userinfoId, int movieNo)throws Exception;
 }

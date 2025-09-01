@@ -1,0 +1,164 @@
+/* 전체 헤더 */
+.header {
+  width: 100%;
+  background-color: #000;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #222;
+}
+
+/* 왼쪽 로고는 브라우저 기준 정렬 */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 36px;
+  object-fit: contain;
+}
+
+/* 오른쪽 전체 wrapper → 중앙 정렬용 */
+.header-right-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* 내부 정렬 박스 */
+.header-inner {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* 검색박스 */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  height: 36px;
+  padding: 4px 10px;
+  flex: 1;
+  max-width: 400px;
+}
+
+.header .search-box input {
+  background: none;
+  border: none;
+  color: white;
+  padding: 6px;
+  font-size: 14px;
+  margin: 0 !important;
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.search-box input::placeholder {
+  color: #aaa;
+}
+
+.search-box button {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 0;
+  line-height: 1;
+  height: 100%;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.search-box button:hover {
+  color: #ff2f6e;
+}
+
+/* 공통 링크, 버튼 스타일 */
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #ff2f6e;
+}
+
+.join-btn {
+  background: #ff2f6e;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  transition: background 0.2s;
+}
+
+.join-btn:hover {
+  background: rgb(250, 137, 173);
+  color: white;
+}
+
+.user-greeting {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.user-greeting a {
+  color: white;
+  font-weight: bold;
+  padding: 0 6px;
+}
+
+.user-greeting a:hover {
+  color: #f6407a;
+}
+
+svg {
+  width: 24px;
+  height: 24px;
+  fill: white;
+  transition: fill 0.2s;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+svg:hover {
+  fill: #ff2f6e;
+}
+
+/* 모든 header 안의 svg는 하얀색으로 기본 설정 */
+.header svg path {
+  fill: white;
+  transition: fill 0.2s;
+}
+
+/* hover 시만 색 변경 */
+.header a:hover svg path {
+  fill: #ff2f6e;
+}
+
+.header a {
+  color: white;
+}
+
+.header a:hover {
+  color: #ff2f6e;
+}
+
+

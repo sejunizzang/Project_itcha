@@ -1,7 +1,5 @@
 package com.itwill.userinfo;
 
-
-
 import java.util.List;
 
 import org.apache.ibatis.io.Resources;
@@ -24,7 +22,7 @@ public class UserInfoDaoImplMyBatis implements UserInfoDao {
     public int insert(UserInfo userInfo) throws Exception {
         try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
             UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-            return userInfoMapper.insertUser(userInfo);
+            return userInfoMapper.insertUser(userInfo);  // profileImage 필드가 포함된 UserInfo 객체 전달
         }
     }
 
@@ -32,7 +30,7 @@ public class UserInfoDaoImplMyBatis implements UserInfoDao {
     public int update(UserInfo userInfo) throws Exception {
         try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
             UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-            return userInfoMapper.updateUser(userInfo);
+            return userInfoMapper.updateUser(userInfo);  // profileImage 필드가 포함된 UserInfo 객체 전달
         }
     }
 
@@ -48,7 +46,7 @@ public class UserInfoDaoImplMyBatis implements UserInfoDao {
     public UserInfo findUserInfo(String userinfoId) throws Exception {
         try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
             UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-            return userInfoMapper.selectUserById(userinfoId);
+            return userInfoMapper.selectUserById(userinfoId);  // profileImage 포함된 UserInfo 객체 반환
         }
     }
 
@@ -56,7 +54,7 @@ public class UserInfoDaoImplMyBatis implements UserInfoDao {
     public List<UserInfo> findUserInfoList() throws Exception {
         try (SqlSession sqlSession = sqlSessionFactory.openSession(true)) {
             UserInfoMapper userInfoMapper = sqlSession.getMapper(UserInfoMapper.class);
-            return userInfoMapper.selectAllUsers();
+            return userInfoMapper.selectAllUsers();  // profileImage 포함된 UserInfo 객체 반환
         }
     }
 

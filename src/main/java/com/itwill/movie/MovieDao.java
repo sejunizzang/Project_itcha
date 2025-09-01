@@ -17,12 +17,20 @@ public interface MovieDao {
 	int delete(int movieNo) throws Exception;
 
 	// 영화 번호로 검색
-	Movie findByMovieNo(int movieNo) throws Exception;
+	Movie searchByMovieNo(int movieNo) throws Exception;
 
 	// 영화 제목 검색
-	List<Movie> findByMovieTitle(String movieTitle) throws Exception;
+	List<Movie> searchByMovieTitle(String movieTitle) throws Exception;
 
 	// 영화 장르 검색
-	List<Movie> findByMovieGenre(String movieGenre) throws Exception;
+	List<Movie> searchByMovieGenre(String movieGenre) throws Exception;
+	
+	//영화 제목 or 장르로 검색
+	List<Movie> searchByMovieTitleOrGenre(String searchKeyword) throws Exception;
+	
+	//중복등록되어있는 영화 있는지 확인
+	boolean isExistByTitle(String movieTitle) throws Exception;
 
+	//isSlider='Y' 영화만 조회
+	List<Movie> selectSliderMovies() throws Exception;
 }

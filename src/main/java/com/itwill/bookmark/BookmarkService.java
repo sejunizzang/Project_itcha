@@ -25,8 +25,8 @@ public class BookmarkService {
 	/*
 	 * 보고싶어요 목록 보기
 	 */
-	public List<Bookmark> getBookmarkByUserId(String userId) throws Exception{
-		return bookmarkDao.findByUserId(userId);
+	public List<Bookmark> getBookmarkByUserId(String sUserinfoId) throws Exception{
+		return bookmarkDao.findByUserId(sUserinfoId);
 	}
 	
 	/*

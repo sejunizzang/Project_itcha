@@ -39,5 +39,16 @@ public class ReviewService {
     public List<Review> getReviewsByMovieNo(int movieNo) throws Exception {
         return reviewDao.findByMovieNo(movieNo);
     }
+    
+    // 특정 리뷰 번호로 리뷰 1건 조회
+    public Review getReviewByNo(int reviewNo) throws Exception {
+        return reviewDao.findByReviewNo(reviewNo);
+    }
+    
+    // 유저가 특정 영화에 작성한 리뷰가 이미 있는지 확인
+    public boolean checkUserReview(String userId, int movieNo) throws Exception {
+    	Review review = reviewDao.findByUserIdAndMovieNo(userId, movieNo);
+        return review != null;  // 이미 리뷰가 있으면 true, 없으면 false
+    }
 
 }

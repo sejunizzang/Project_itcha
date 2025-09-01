@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+.review-buttons {
+	background-color: #ff2f6e;
+	padding: 4px 8px;
+	color: white;
+	border-radius: 4px;
+	text-decoration: none;
+	font-weight: bold;
+	display: inline-block;
+	text-align: center;
+	margin: 0 auto;
+}
+
+.review-buttons:hover {
+	background-color: #e61b5a;
+}
+
+.delete-button {
+	background-color: #e61b5a;
+}
